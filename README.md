@@ -198,3 +198,14 @@
   - [Mem0 速读精要](https://github.com/limouren2000/llms-dev-study/blob/main/4.Paper-read/paper-read-brief/examples/Mem0%E9%80%9F%E8%AF%BB%E7%B2%BE%E8%A6%81.md)
   - [Graph of Thoughts 速读精要](https://github.com/limouren2000/llms-dev-study/blob/main/4.Paper-read/paper-read-brief/examples/Graph%20of%20Thoughts%20%E9%80%9F%E8%AF%BB%E7%B2%BE%E8%A6%81.md)
   - [Tree of Thoughts 速读精要](https://github.com/limouren2000/llms-dev-study/blob/main/4.Paper-read/paper-read-brief/examples/Tree%20of%20Thoughts%20%E9%80%9F%E8%AF%BB%E7%B2%BE%E8%A6%81.md)
+
+
+## Star History
+
+<a href="https://star-history.com/#limouren2000/llms-dev-study&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=limouren2000/llms-dev-study&type=Date&theme=dark&v=20261125" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=limouren2000/llms-dev-study&type=Date&v=20261125" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=limouren2000/llms-dev-study&type=Date&v=20261125" />
+  </picture>
+</a>
